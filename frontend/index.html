@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NekoBlog CMS</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">NekoBlog CMS</p>
+      <h1>Editorial CRUD with a calm dashboard soul.</h1>
+    </header>
+    <section class="layout">
+      <form id="postForm" class="panel">
+        <input type="hidden" id="postId">
+        <label>Title<input id="title" required minlength="3"></label>
+        <label>Excerpt<input id="excerpt" required minlength="5"></label>
+        <label>Tags<input id="tags" placeholder="fastapi,sqlite"></label>
+        <label>Content<textarea id="content" required minlength="10"></textarea></label>
+        <div class="actions">
+          <button type="submit">Save post</button>
+          <button type="button" id="resetForm">Reset</button>
+        </div>
+        <p id="status" class="status"></p>
+      </form>
+      <section id="posts" class="posts" aria-live="polite"></section>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
